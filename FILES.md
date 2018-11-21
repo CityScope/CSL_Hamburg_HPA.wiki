@@ -2,7 +2,8 @@ Here the models we're working with:
 
 HBF_Detail.gaml - A close view into the Central Station area. Ideally, this model should represent the spatial movement of cruise passengers arriving by train, dropping off the luggage, and taking taxis and bus shuttles. Running parallel, people (not cruise passengers) arrive at the station and go to random destinations.
 
-Currently, this model considers the following major species
+Currently, this model considers the following major species:
+
 -'entry_points' represent the platforms. Each row of 'entry_points' has an ID number. When the random number 'coming_train' coincides with the platform ID, those entry points create 'people' and 'tourists'.
 -'people' they arrive by train and go to metro stations.
 -'tourists' they arrive by train and look for the drop-off area to leave the luggage. Once they find the area, the proceed to drop the luggage and take the bus shuttle.
