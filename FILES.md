@@ -4,10 +4,10 @@ HBF_Detail.gaml - A close view into the Central Station area. Ideally, this mode
 
 Currently, this model considers the following major species:
 
--'entry_points' represent the platforms. Each row of 'entry_points' has an ID number. When the random number 'coming_train' coincides with the platform ID, those entry points create 'people' and 'tourists'.
--'people' they arrive by train and go to metro stations.
--'tourists' they arrive by train and look for the drop-off area to leave the luggage. Once they find the area, the proceed to drop the luggage and take the bus shuttle.
--'sprinters' they have a maximum capacity of luggage. When they're full, they leave and come back empty.
+'entry_points' represent the platforms. Each row of 'entry_points' has an ID number. When the random number 'coming_train' coincides with the platform ID, those entry points create 'people' and 'tourists'.
+'people' they arrive by train and go to metro stations.
+'tourists' they arrive by train and look for the drop-off area to leave the luggage. Once they find the area, the proceed to drop the luggage and take the bus shuttle.
+'sprinters' they have a maximum capacity of luggage. When they're full, they leave and come back empty.
 
 Interactive_Move_Terminals_Test_1.gaml - A test about how to interact while the simulation is running. People go from the Central Station to given destinations, which can be moved, copied or removed by clicking with the mouse. Ideally, this interaction should be transferred to CityScopes inputs. Instead of clicking, the interaction should be placing a Lego brick or taping a touch-table. After adapting the model to CityScopes, the code should be integrated in the model "HBF_Detail" to be able to move bus shuttles and drop-off areas.
 
