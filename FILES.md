@@ -1,4 +1,5 @@
-Here the models we're working with
+Here the models we're working with:
+
 HBF_Detail.gaml - A close view into the Central Station area. Ideally, this model should represent the spatial movement of cruise passengers arriving by train, dropping off the luggage, and taking taxis and bus shuttles. Running parallel, people (not cruise passengers) arrive at the station and go to random destinations.
 
 Currently, this model considers the following major species
@@ -15,7 +16,7 @@ Gama Model_case area.zip https://github.com/CityScope/CSL_Hamburg_HPA/files/2568
 
 Here the shapefile layers of the project area. https://github.com/CityScope/CSL_Hamburg_HPA/issues/2#issue-378782228
 
-Here the input data to work with
+Here the input data to work with:
 
 -Ship Schedules: contains the arrival and departure time of every ship until the end of the season 2019. (which terminal, capacity of passengers, size, speed, amount of sprinters running and percentage of people going to the train station).
 #Ship Schedules.xlsx https://github.com/CityScope/CSL_Hamburg_HPA/files/2576619/Ship.Schedules.xlsx
